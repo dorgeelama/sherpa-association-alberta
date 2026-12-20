@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Calgary Sherpa Association — from the Himalayas to the Rockies. A community website prototype."><title>Events | Calgary Sherpa Association</title>
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+  </head>
+  <body data-page="events">
+    <a href="#main" class="skip">Skip to content</a>
+    <header class="header" id="site-header">
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="fade">
+        <section class="page-title">
+          <div class="container">
+            <p class="kicker">Gather together</p>
+            <h1>Events & gatherings</h1>
+            <p>Make memories, celebrate traditions and stay connected with our community.</p>
+          </div>
+        </section>
+        <div class="flagline" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <section class="section">
+          <div class="container">
+            <p class="kicker">Community calendar</p>
+            <h2>Find an event</h2>
+            <p class="lead">The events below are illustrative examples only. No dates, locations or bookings are confirmed.</p>
+            <div class="filters" aria-label="Filter event"><button class="filter active" data-eventfilter="All" aria-pressed="true">All</button><button class="filter " data-eventfilter="Culture" aria-pressed="false">Culture</button><button class="filter " data-eventfilter="Community" aria-pressed="false">Community</button><button class="filter " data-eventfilter="Youth" aria-pressed="false">Youth</button>
+            </div>
+            <div id="eventlist" aria-live="polite" class="cards">
+            </div>
+          </div>
+        </section>
+        <section class="cta">
+          <p class="eyebrow">Our community starts with you</p>
+          <h2>Find your place among us.</h2>
+          <p>Whether you are new to Calgary, growing up here or have called this city home for years, there is room for you in our community.</p><a class="btn red" href="../pages/membership.html">Become a member</a>
+        </section>
+      </div>
+    </main>
+    <footer id="footer">
+    </footer>
+    <dialog id="dialog" aria-labelledby="dialog-title"><button type="button" class="close" aria-label="Close dialog">×</button>
+      <div id="dialogcontent">
+      </div>
+    </dialog>
+    <script defer src="../components/navbar.js">
+    </script>
+    <script defer src="../components/footer.js">
+    </script>
+    <script defer src="../js/main.js">
+    </script>
+    <script defer src="../components/event-card.js">
+    </script>
+    <script defer src="../js/events.js">
+    </script>
+  </body>
+</html>

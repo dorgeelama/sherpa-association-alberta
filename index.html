@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Calgary Sherpa Association — from the Himalayas to the Rockies. A community website prototype."><title>Home | Calgary Sherpa Association</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body data-page="home">
+    <a href="#main" class="skip">Skip to content</a>
+    <header class="header" id="site-header">
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="fade">
+        <section class="hero">
+          <div class="hero-inner fade">
+            <p class="eyebrow">Our heritage. Our home.</p>
+            <h1>From the Himalayas<br>to the <em>Rockies.</em>
+            </h1>
+            <p>Celebrating Sherpa culture, connecting generations, and building a welcoming community right here in Calgary.</p>
+            <div class="actions"><a class="btn red" href="pages/contact.html">Become a member</a><a class="btn light" href="pages/events.html">Explore events</a>
+            </div>
+          </div><span class="hero-caption">Himalayan landscape · illustrative imagery</span>
+        </section>
+        <div class="flagline" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <section class="section">
+          <div class="container">
+            <div class="intro">
+              <div>
+                <p class="kicker">Welcome to our community</p>
+                <h2>Rooted in heritage.<br>United by belonging.</h2>
+                <p>Our story brings together two mountain landscapes and generations of Sherpa families. Calgary is our home, and our Himalayan heritage is an enduring part of who we are.</p>
+                <p>The Calgary Sherpa Association is envisioned as a place to connect, celebrate our traditions, support one another, and pass our cultural identity on to future generations.</p><a href="pages/about.html" class="btn outline">Get to know us</a>
+              </div>
+              <div class="visual">
+                <div class="photo community " role="img" aria-label="Illustrative Sherpa community gathering"><span class="image-label">Community gathering · illustrative</span>
+                </div>
+              </div>
+            </div>
+            <div class="pillars">
+              <article class="pillar"><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M13 12a5 5 0 1 1 10 0 5 5 0 0 1-10 0Zm-5 20v-5c0-5 4-8 10-8s10 3 10 8v5M3 28v-4c0-4 3-7 7-8m23 12v-4c0-4-3-7-7-8"/></svg>
+                <h3>Community</h3>
+                <p>A welcoming space for families, newcomers and friends.</p>
+              </article>
+              <article class="pillar"><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M2 30 15 6l10 16 5-8 7 16H2Zm8-15 5 3 5-3"/></svg>
+                <h3>Heritage</h3>
+                <p>Keeping our stories, languages and traditions alive.</p>
+              </article>
+              <article class="pillar"><svg viewBox="0 0 38 38" aria-hidden="true"><rect x="5" y="7" width="26" height="26" rx="2"/><path d="M5 15h26M12 2v10M24 2v10m-12 8h4m4 0h4m-12 6h4m4 0h4"/></svg>
+                <h3>Connection</h3>
+                <p>Coming together through celebrations and shared experiences.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section class="section cream">
+          <div class="container">
+            <div class="splithead">
+              <div>
+                <p class="kicker">Gather with us</p>
+                <h2>Upcoming events</h2>
+                <p>Discover the kinds of gatherings we hope to share.</p>
+              </div><a class="btn outline" href="pages/events.html">View all events</a>
+            </div>
+            <div class="cards" id="eventlist" data-limit="3" aria-live="polite">
+            </div>
+            <p class="note">Sample events for this prototype. Dates and venues are not confirmed.</p>
+          </div>
+        </section>
+        <section class="culture-band dark">
+          <div class="photo rockies " role="img" aria-label="Canadian Rockies – illustrative image">
+          </div>
+          <div class="copy">
+            <p class="eyebrow">Two mountain homes</p>
+            <h2>A culture that travels<br>with us.</h2>
+            <p>From the stories and traditions of the Himalayas to life in the Canadian Rockies, our shared heritage continues to evolve across generations.</p><a href="pages/culture.html" class="btn light">Explore Sherpa culture</a>
+          </div>
+        </section>
+        <section class="cta">
+          <p class="eyebrow">Our community starts with you</p>
+          <h2>Find your place among us.</h2>
+          <p>Whether you are new to Calgary, growing up here or have called this city home for years, there is room for you in our community.</p><a class="btn red" href="pages/contact.html">Become a member</a>
+        </section>
+      </div>
+    </main>
+    <footer id="footer">
+    </footer>
+    <dialog id="dialog" aria-labelledby="dialog-title"><button type="button" class="close" aria-label="Close dialog">×</button>
+      <div id="dialogcontent">
+      </div>
+    </dialog>
+    <script defer src="components/navbar.js">
+    </script>
+    <script defer src="components/footer.js">
+    </script>
+    <script defer src="js/main.js">
+    </script>
+    <script defer src="components/event-card.js">
+    </script>
+    <script defer src="js/events.js">
+    </script>
+  </body>
+</html>

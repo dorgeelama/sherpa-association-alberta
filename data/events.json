@@ -1,0 +1,29 @@
+[
+  {
+    "id": "gyalpo-losar",
+    "title": "Gyalpo Losar Celebration",
+    "category": "Culture",
+    "date": "Feb 2027 · Date TBD",
+    "place": "Calgary · Venue TBD",
+    "photo": "losar",
+    "description": "Welcome the new year together with traditional music, dance, shared food and time with family and friends."
+  },
+  {
+    "id": "summer-picnic",
+    "title": "Summer Community Picnic",
+    "category": "Community",
+    "date": "Jul 2027 · Date TBD",
+    "place": "Calgary park · Location TBD",
+    "photo": "picnic",
+    "description": "An outdoor afternoon of shared meals, games and good company for community members of all ages."
+  },
+  {
+    "id": "youth-volunteer",
+    "title": "Youth Volunteer Gathering",
+    "category": "Youth",
+    "date": "Sep 2027 · Date TBD",
+    "place": "Calgary · Venue TBD",
+    "photo": "volunteer",
+    "description": "A space for young members to connect, share ideas and help shape our future community initiatives."
+  }
+]

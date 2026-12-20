@@ -1,0 +1,15 @@
+/* Global colour and typography tokens. */
+
+:root {
+  --navy: #102e43;
+  --deep: #0b2435;
+  --ink: #142c3a;
+  --muted: #65716f;
+  --cream: #f7f4ec;
+  --paper: #fdfcf8;
+  --red: #a33c37;
+  --gold: #c29b56;
+  --line: #dedbd0;
+  --serif: Georgia,'Times New Roman',serif;
+  --sans: Inter,'Segoe UI',Arial,sans-serif;
+}

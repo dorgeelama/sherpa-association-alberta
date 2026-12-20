@@ -1,0 +1,320 @@
+/* Responsive breakpoints, reduced-motion behavior and photo aspect ratio. */
+
+@media (max-width: 1050px) {
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .navwrap {
+    padding: 0 24px;
+    gap: 15px;
+  }
+
+  .navcta {
+    padding: 10px 16px;
+  }
+
+  .brand strong {
+    font-size: 16px;
+  }
+
+  .brand small {
+    font-size: 9px;
+  }
+
+  .mark {
+    width: 56px;
+    height: 56px;
+  }
+
+  .container {
+    padding: 0 30px;
+  }
+
+  .intro {
+    gap: 42px;
+  }
+
+  .event-card .photo {
+    height: 190px;
+  }
+
+  .footbottom {
+    margin: 38px 30px 0;
+  }
+}
+
+/* Tablet and mobile navigation */
+
+@media (max-width: 800px) {
+  .topline {
+    padding: 6px 20px;
+    font-size: 11px;
+  }
+
+  .topline span:last-child {
+    display: none;
+  }
+
+  .navwrap {
+    height: 72px;
+    position: relative;
+  }
+
+  .mark {
+    width: 48px;
+    height: 48px;
+  }
+
+  .menu {
+    display: block;
+    margin-left: auto;
+  }
+
+  .navcta {
+    display: none;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    z-index: 20;
+    top: 72px;
+    left: 0;
+    right: 0;
+    max-height: calc(100vh - 110px);
+    overflow: auto;
+    background: var(--paper);
+    box-shadow: 0 12px 20px #0002;
+    padding: 10px 24px 18px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    padding: 13px 0;
+    font-size: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  nav a.active:after {
+    display: none;
+  }
+
+  .hero {
+    min-height: 555px;
+  }
+
+  .hero-inner {
+    padding: 65px 0 90px;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 10vw, 78px);
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .hero-caption {
+    font-size: 11px;
+  }
+
+  .section {
+    padding: 58px 0;
+  }
+
+  .intro,
+  .culture-band,
+  .form-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .intro .photo {
+    height: 300px;
+  }
+
+  .pillars {
+    margin-top: 40px;
+    grid-template-columns: 1fr;
+  }
+
+  .pillar,
+  .pillar + .pillar {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 20px 0;
+  }
+
+  .cards,
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .splithead {
+    align-items: start;
+  }
+
+  .footer .container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer .container > div:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .culture-band .photo {
+    min-height: 330px;
+  }
+
+  .culture-band .copy {
+    padding: 40px 30px;
+  }
+
+  .form-layout {
+    gap: 30px;
+  }
+
+  .page-title {
+    padding: 50px 0;
+  }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 520px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .hero {
+    min-height: 580px;
+  }
+
+  .hero-inner {
+    width: calc(100% - 40px);
+  }
+
+  .hero h1 {
+    font-size: 51px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero:before {
+    background: linear-gradient(
+      90deg,
+      #091d30cf,
+      #091d3061
+    );
+  }
+
+  .actions .btn {
+    padding: 12px 16px;
+  }
+
+  .splithead {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .cards,
+  .gallery,
+  .detail-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .event-card .photo {
+    height: 230px;
+  }
+
+  .gallery-item .photo {
+    height: 245px;
+  }
+
+  .form-card {
+    padding: 22px;
+  }
+
+  .intro .photo {
+    height: 240px;
+  }
+
+  .footer .container {
+    gap: 25px;
+  }
+
+  .footer .brand strong {
+    font-size: 17px;
+  }
+
+  .footbottom {
+    margin: 30px 20px 0;
+    flex-direction: column;
+  }
+
+  .cta {
+    padding: 55px 20px;
+  }
+
+  .hero-caption {
+    right: 20px;
+  }
+
+  .modalphoto {
+    height: 245px;
+  }
+}
+
+/* Accessibility: reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Preserve the original aspect ratio of each generated photo tile. */
+
+@supports (width: 1cqh) {
+  .photo {
+    container-type: size;
+    background-image: none;
+  }
+
+  .photo:before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100%, 225cqh);
+    height: max(100%, 44.444cqw);
+    transform: translate(-50%, -50%);
+    background-image: url('../assets/community-grid.png');
+    background-size: 200% 300%;
+    background-position: inherit;
+    background-repeat: no-repeat;
+  }
+
+  .image-label {
+    z-index: 1;
+  }
+}
